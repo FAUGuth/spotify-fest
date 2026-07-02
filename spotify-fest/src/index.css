@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Anton", sans-serif;
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-monoton: "Monoton", cursive;
+  --font-archivo: "Archivo Black", sans-serif;
+  --color-spotify: #1db954;
+}
+
+html {
+  background-color: #09090b;
+}
